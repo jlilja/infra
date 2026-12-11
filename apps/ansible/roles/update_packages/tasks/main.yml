@@ -1,6 +1,4 @@
 ---
-# https://docs.ansible.com/ansible/latest/collections/ansible/builtin/package_module.html
-- name: Update all packages to present
-  ansible.builtin.package:
-    name: "*"
-    state: present
+
+- name:
+  ansible.builtin.include_tasks: "{{ operating_system }}.yml"

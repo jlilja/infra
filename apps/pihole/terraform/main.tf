@@ -17,3 +17,8 @@ resource "pihole_local_dns" "local_domains" {
   hostname = each.value
   ip       = "192.168.86.20"
 }
+
+resource "pihole_local_dns" "device_baileys" {
+  hostname = "baileys.liljalab.com"
+  ip       = "192.168.86.36"
+}

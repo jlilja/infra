@@ -11,6 +11,7 @@ tasks:
       - ansible-playbook -i $INVENTORY $PLAYBOOK --ask-become-pass --ask-pass
     env:
       PLAYBOOK: configure-synology.yml
+      INVENTORY: inventory/nodes.ini
 
   create-ansible-user:
     desc: "Create ansible user with docker group"

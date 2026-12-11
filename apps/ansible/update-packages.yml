@@ -1,7 +1,6 @@
 ---
 
 - name: Update packages
-  hosts: nuc
-  become: true
+  hosts: update
   roles:
     - update_packages
