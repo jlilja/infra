@@ -1,0 +1,14 @@
+---
+
+- name: Update all Fedora packages
+  become: true
+  ansible.builtin.dnf:
+    name: "*"
+    state: latest
+    update_only: true
+    update_cache: true
+  register: update_result
+
+- name: Display the output of DNF update
+  ansible.builtin.debug:
+    var: update_result

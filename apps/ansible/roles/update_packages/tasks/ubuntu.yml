@@ -1,0 +1,13 @@
+---
+
+- name: Update all Ubuntu packages
+  become: true
+  ansible.builtin.apt:
+    name: "*"
+    state: latest
+    update_cache: true
+  register: update_result
+
+- name: Display the output of apt update
+  ansible.builtin.debug:
+    var: update_result.stdout_lines
