@@ -1,6 +1,6 @@
 ---
 
-- name: Update all Ubuntu packages
+- name: Ubuntu - Update all packages
   become: true
   ansible.builtin.apt:
     name: "*"
@@ -8,6 +8,6 @@
     update_cache: true
   register: update_result
 
-- name: Display the output of apt update
+- name: Ubuntu - Display the output
   ansible.builtin.debug:
     var: update_result.stdout_lines
