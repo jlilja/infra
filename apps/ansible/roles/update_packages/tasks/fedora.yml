@@ -1,6 +1,6 @@
 ---
 
-- name: Update all Fedora packages
+- name: Fedora - Update all packages
   become: true
   ansible.builtin.dnf:
     name: "*"
@@ -9,6 +9,6 @@
     update_cache: true
   register: update_result
 
-- name: Display the output of DNF update
+- name: Fedora - Display the output
   ansible.builtin.debug:
     var: update_result
