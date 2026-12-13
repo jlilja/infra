@@ -1,12 +1,13 @@
 locals {
   jameson_tls_terminated_services = [
-    "truenas.liljalab.com",
-    "warracker.liljalab.com",
     "dns.liljalab.com",
     "immich.liljalab.com",
     "jameson.liljalab.com",
-    "plex.liljalab.com",
+    "mediaserver.liljalab.com",
+    "truenas.liljalab.com",
+    "warracker.liljalab.com",
     # "cloudkey.liljalab.com",
+    # "plex.liljalab.com",
     # "router.liljalab.com",
   ]
 }

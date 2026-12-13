@@ -47,11 +47,18 @@ warracker.liljalab.com {
 	reverse_proxy 192.168.86.33:30148
 }
 
-plex.liljalab.com {
+# plex.liljalab.com {
+# 	import headers
+# 	import ovh
+# 
+# 	reverse_proxy 192.168.86.33:32400
+# }
+
+mediaserver.liljalab.com {
 	import headers
 	import ovh
 
-	reverse_proxy 192.168.86.33:32400
+	reverse_proxy 192.168.86.33:30013
 }
 
 # router.liljalab.com {
