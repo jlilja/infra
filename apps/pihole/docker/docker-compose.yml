@@ -17,7 +17,7 @@ services:
       FTLCONF_dns_listeningMode: 'ALL'
       FTLCONF_dns_upstreams: unbound
     volumes:
-      - './pihole.toml:/etc/pihole/pihole.toml'
+      - 'etc-pihole:/etc/pihole'
     cap_add:
       - NET_ADMIN
     secrets:
@@ -41,3 +41,6 @@ networks:
     name: proxy
   unbound:
     name: unbound
+
+volumes:
+  etc-pihole:
